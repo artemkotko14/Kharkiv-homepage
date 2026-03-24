@@ -44,6 +44,6 @@ It was built using HTML and CSS with a focus on layout, styling, hover effects, 
 
 ## Author
 
-**Artem Kotko**
+- Github - [Artem Kotko](https://github.com/artemkotko14)
 
 ---
