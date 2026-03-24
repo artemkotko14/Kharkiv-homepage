@@ -1,0 +1,188 @@
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+:root {
+  --yellow: #fdf62cff;
+  --fresh-sky: #37a8ebff;
+  --twitter-blue: #027ad5ff;
+  --dark-blue: #1d3557ff;
+}
+
+body {
+  text-align: center;
+  font-family: "Nunito", sans-serif;
+  font-style: normal;
+  color: var(--dark-blue);
+}
+#title {
+  background-color: var(--yellow);
+  opacity: 0.9;
+  color: var(--twitter-blue);
+  display: inline-block;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.5rem;
+  margin-top: 0.4rem;
+}
+#subtitle {
+  text-shadow: 0 0 4px var(--yellow);
+}
+.hero {
+  background-image: url("./images/Kharkiv.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 30rem;
+  width: 100%;
+  margin: 0;
+}
+.activities {
+  padding: 2.375rem 2.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.activities-title {
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.activities-list {
+  display: flex;
+  gap: 2.125rem;
+}
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 20px;
+  padding: 0.375rem 0;
+}
+.activity:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  background-color: var(--fresh-sky);
+  cursor: pointer;
+}
+.activity:hover .activity-img {
+  border: 2px solid var(--yellow);
+  box-shadow: 0 0 8px var(--yellow);
+}
+.activity-img {
+  width: 6.25rem;
+  height: 6.25rem;
+  border-radius: 50%;
+}
+.activity-name {
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.activity-description {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 100%;
+}
+.guide-card {
+  max-width: 25rem;
+  display: flex;
+  gap: 0.4375rem;
+  margin: 3.125rem auto;
+  background-color: var(--fresh-sky);
+  padding: 1.4375rem 0.8125rem;
+  border-radius: 10px;
+  box-shadow: 0px 6px 0px 0px var(--yellow);
+}
+.guide-img {
+  width: 11.25rem;
+  border-radius: 10px;
+}
+.guide-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: -1rem;
+  gap: 1rem;
+}
+.guide-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.guide-description {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.guide-name {
+  margin-top: 0.625rem;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
