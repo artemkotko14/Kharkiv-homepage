@@ -8,6 +8,19 @@ It was built using HTML and CSS with a focus on layout, styling, hover effects, 
 
 ---
 
+### Screenshot
+
+![](./images/screenshot.png)
+
+---
+
+### Links
+
+- Solution URL: [GitHub](https://github.com/artemkotko14/Kharkiv-homepage)
+- Live Site URL: [Webpage](https://kharkiv-homepage.netlify.app/)
+
+---
+
 ## Features
 
 - Hero section with background image
